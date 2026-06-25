@@ -1,0 +1,6 @@
+{
+  "name": "Ticketmaster Coupon",
+  "description": "A high-fidelity Ticketmaster Coupon promotion landing page with live notification cards and an FAQ section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
